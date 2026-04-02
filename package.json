@@ -1,0 +1,17 @@
+{
+  "name": "lab9-10",
+  "version": "1.0.0",
+  "description": "Lab 9–10 PHP auth (serve with: php -S localhost:8080)",
+  "license": "ISC",
+  "author": "Abhai Sasidharan",
+  "type": "commonjs",
+  "scripts": {
+    "sass-build": "sass scss/style.scss css/style.css --no-source-map --style=compressed",
+    "sass-watch": "sass scss/style.scss css/style.css --no-source-map --style=compressed --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.97.3"
+  }
+}
